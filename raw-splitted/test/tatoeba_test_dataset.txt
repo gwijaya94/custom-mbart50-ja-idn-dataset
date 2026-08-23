@@ -1,0 +1,673 @@
+176757	君を頼りにしているよ。	Aku mengandalkanmu.
+1212988	君のケーキはおいしい。	Kuemu enak.
+192600	ラジオをつけてください。	Tolong nyalakan radionya.
+4765	だから何？	Terus kenapa?
+3468680	月は地球の唯一の衛星である。	Bulan adalah satu-satunya satelit bumi.
+163959	私の家は郊外にある。	Rumahku di pinggiran kota.
+1698667	彼はまだ山から戻らない。	Dia belum kembali dari gunung.
+9203598	手を放して。	Lepaskan tanganku.
+178033	君の名前は知っている。	Aku tahu namamu.
+237285	「あなたの辞書を使ってもいいですか」「はい、どうぞ」	"Boleh saya pinjam kamusnya?" "Iya, silakan."
+176732	君達はどうやってお互いを知り合ったのですか。	Bagaimana Anda bisa saling kenal?
+6832783	トムは私に全ては語らなかった。	Tom tidak berbicara sepenuhnya.
+1172938	トムとフランクはいい友達です。	Tom dan Frank adalah teman yang baik.
+157385	兄と映画に行きました。	Aku pergi ke bioskop dengan kakakku.
+200956	どこで切符を受け取ればいいのですか。	Dimana aku bisa mendapatkan tiket itu?
+1063564	このお茶、苦すぎるよ。	Teh ini terlalu pahit.
+2073753	まだ怖いの？	Kamu masih takut?
+149537	質問があったら、遠慮しないで先生に聞きなさい。	Jika ada pertanyaan, janganlah ragu untuk bertanya pada gurumu.
+84358	父は毎朝ジョギングする。	Ayahku pergi joging setiap pagi.
+85473	必ず時間通りに来なさい。	Datanglah pada waktu yang tepat.
+12319835	この街には、たくさん映画館があります。	Di kota ini terdapat banyak bioskop.
+231540	あなたは明日お暇ですか。	Apakah Anda ada acara besok?
+230604	あの男はあきらかに我々をだましている。	Lelaki itu jelas mengelabui kami.
+213655	そこに住んでいる人々は私の友人です。	Orang-orang yang tinggal di sana adalah temanku.
+188062	何か悪いことでもあったの？	Kamu kenapa?
+149344	実際、睡眠は人間にはどうしても欠かせない。	Faktanya, manusia tak bisa hidup tanpa tidur.
+3116010	郵便局の営業時間は何時からですか？	Kantor pos mulai buka dari jam berapa?
+9092733	ところで、この後何するの？	Omong-omong, apa yang akan kamu lakukan setelah ini?
+417957	あなたは何をしていたんですか。	Sedang apa kau tadi?
+10908756	私には三人の子供がいる。	Saya punya tiga anak.
+2951718	暑くないんですか？	Memangnya tidak panas?
+4754	急いで！	Cepat!
+1639638	今朝、私は天使を見た。	Tadi pagi, saya melihat malaikat.
+191953	わたしが家に帰ってきたとき、彼はテレビを見ていました。	Dia sedang menonton televisi ketika aku pulang.
+186515	過ぎ去ったことを嘆いてもしょうがない。	Tidak ada gunanya menyesali apa yang telah berlalu.
+204401	そんなことは私の能力ではできない。	Hal itu di luar kemampuan saya.
+1114252	彼女は精神保健福祉士を目指していて、大学では特に精神障害者のインテグレーションについて勉強している。	Dia tertarik pada pelayanan kesehatan mental, maka dari itu perkuliahannya sebagian besar mempelajari tentang integrasi dari orang yang menderita gangguan jiwa.
+112290	彼はその話がよほど面白かったようだ。	Kelihatannya cerita itu begitu menarik baginya.
+12393581	その本は全部読んだよ。	Aku sudah membaca semua buku itu.
+187115	家には２匹の犬がいる。１匹は黒で、もう１匹は白である。	di rumah kami memiliki 2 ekor anjing. satu ekor berwarna hitam, satu ekornya lagi berwarna putih
+163979	私の家はテムズ川の南岸にある。	Rumahku berada di daratan selatan sungai Thames.
+165373	私たちは日が地平線に沈んでいくのを見守っていた。	Kami melihat matahari tenggelam di ujung cakrawala.
+200900	どこへ行きたいの？	Anda ingin pergi ke mana?
+8389364	結果はどうですか。	Bagaimana hasilnya?
+225296	ケーキを食べ過ぎないようにね。	Kuenya jangan dimakan banyak-banyak, ya.
+2740709	トムは元気してる？	Apa Tom sehat?
+1141342	私は非社交的かもしれないけれど人と話さないわけではない。	Aku mungkin antisosial tapi itu ga berarti aku ga ngomong sama orang lain.
+3465007	日本製の車は世界中で使われている。	Mobil produksi Jepang digunakan di seluruh dunia.
+93578	彼女は２０分で化粧を済ませた。	Dia berdandan selama 20 menit.
+12412210	なぜ不可能だと思うんですか？	Kenapa menurutmu itu tidak mungkin?
+224923	コーヒーのおかわりはいかがですか。	Anda ingin segelas kopi lagi?
+2673279	説明下手でごめんね。	Maaf kalau penjelasannya kurang baik.
+2852943	キリンってなんて鳴くんだろう？	Suaranya jerapah itu gimana sih?
+1680679	こんにちは、お元気ですか？	Halo, bagaimana kabarmu?
+3480386	教えて。	Ajarkan; Kasih tahu.
+200182	トムとスーは互いに愛し合っています。	Tom dan Sue saling mencintai satu sama lain.
+86372	彼女は洋服の好みが極端だ。	Selera berpakaiannya ekstrem.
+78005	両親は私に老人を敬うように言った。	Orang tuaku menyuruhku untuk menghormati orang yang lanjut usia.
+1590754	私が格好いい奴と思いますか。	Apa menurutmu aku ini orang yang keren?
+12505126	理由は簡単だよ。	Alasannya gampang, kok.
+175122	見知らぬ男が彼女をナイフで脅した。	Seorang pria tidak dikenal mengancamnya dengan pisau.
+163955	私の家は大家族だ。	Keluargaku adalah keluarga besar.
+2976927	なくしていた財布を見つけた。	Aku menemukan dompetku yang hilang.
+1264217	私は人間です。	Saya manusia.
+3069828	手紙の返事をお忘れなく。	Jangan lupa membalas suratnya.
+2138427	彼はそういう冷たい人だ。	Dia adalah pria yang sangat dingin.
+765136	この文はTatoebaにより無作為に表示されています。	Ini adalah kalimat yang ditampilkan secara acak melalui Tatoeba.
+191296	暗くなったらひとりで歩いてはいけません。	Jangan berjalan seorang diri setelah hari menjadi gelap.
+2129474	それを使ってもよろしいでしょうか。	Bolehkah aku menggunakannya?
+3488527	気色悪いー！	Menjijikkan!
+148708	主権は人民にある。	Kedaulatan ada di tangan rakyat.
+1639638	今朝、私は天使を見た。	Pagi ini, aku melihat seorang malaikat.
+3479892	鼻血出てるよ。	Hidungmu mimisan!
+200933	どこに行きますか。	Kau mau pergi ke mana?
+111738	彼はどうかしたのですか。	Ada apa dengannya?
+114312	彼はうちの弟と親しい。	Dia dekat dengan adikku.
+2125747	お手伝いしましょうか？	Mau saya bantu?
+218242	これは星についての本です。	Ini adalah buku tentang bintang.
+230504	あの馬に賭ければ勝つかもしれない。	Kalau bertaruh ke kuda itu mungkin menang.
+111518	彼はとても不注意なので間違った列車に乗ってしまった。	Saking cerobohnya, dia sampai salah menaiki kereta.
+113471	彼はすぐに来ます。	Ia akan segera datang.
+1171972	電気を消してください。	Tolong matikan lampu-lampunya.
+153284	私は彼女の言うことを理解できない。	Aku tidak bisa memahami yang dia katakan.
+159397	私はテレビを見るのが好きだ。	Aku suka menonton TV.
+216050	ジムだけでなく、彼の両親も病気だ。	Bukan hanya Jim, kedua orang tuanya pun juga sakit.
+224050	このＣＤプレイヤーを棚の前の端にぴったりとくっつけてください。	Letakkan pemutar CD ini di atas rak, di ujung bagian depan.
+187556	何を作ったの？	Kamu bikin apa?
+3352275	もしも地球の自転が止まったらどうなると思う？	Menurutmu apa yang terjadi kalau misalnya rotasi bumi terhenti?
+12462081	インターネット接続をご確認ください。	Silakan cek koneksi internet Anda.
+4974	良い考えだね！	Ide yang bagus!
+425744	見してくれ。	Perlihatkan padaku.
+186640	火曜日までに返事をいただけるようお願いします。	Saya harap saya bisa menerima balasan dari Anda sebelum hari Selasa.
+231281	あのノートは誰のですか？	Buku catatan itu punya siapa?
+349892	私は１８歳です。	Saya berusia 18 tahun.
+12726903	彼もチョコレートが好きだ。	Dia juga suka cokelat.
+95065	彼女なら面識があります。	Aku mengenal dia.
+98431	彼らの努力には賞賛しないわけにはいけません。	Kami patut memuji usahanya.
+901520	まだ決めてないです。	Saya masih belum menentukannya.
+8590682	髪がまだ濡れてる。	Rambutku masih basah.
+198275	はさみを貸してくださいますか。	Apakah saya boleh pinjam gunting?
+12703166	8時間経った。	Delapan jam berlalu.
+3081092	この橋は2年前に建設された。	Jembatan ini dibangun 2 tahun yang lalu.
+12715938	気になる。	Aku penasaran.
+120346	彼が最初に到着した人でした。	Dia orang pertama yang tiba.
+1708643	トムはさらに三年間、フランス語の勉強を続けた。	Tom melanjutkan mempelajari bahasa Prancis hingga tiga tahun ke depan.
+4975896	お分かり頂けたと思います。	Aku yakin kau memahaminya.
+4975936	トムは泣いているようです。	Tom kelihatannya menangis.
+3073638	もう時間だ。行かないと。	Sudah waktu untuk saya pergi. Saya harus pergi sekarang.
+770823	パウラに何て言ったの？	Kamu bilang apa ke Paula?
+4777914	もうすぐ六時になります。	Sebentar lagi jam enam.
+200158	トムのようなよい生徒はわがクラスの名誉だ。	Siswa yang pandai seperti Tom adalah kebanggaan bagi kelas kita.
+1503515	飛び降りろ！	Lompat!
+151096	試験の結果が発表されたら知らせてあげよう。	Aku akan memberitahumu jika hasil ujiannya sudah diumumkan.
+172628	今は忙しい。	Aku sibuk sekarang.
+1202342	チョコが好きだ。	Aku suka cokelat.
+329760	蛙の子は蛙。	Anak laki-laki mirip dengan ayahnya.
+785901	高級なレストランで食事をして、高級なホテルに泊まった。	Kami makan di restoran mahal atas dan menginap di hotel kelas atas.
+219732	この本はあなたのですか。	Buku ini milikmu?
+103420	彼は世界記録を破った。	Dia memecahkan rekor dunia.
+78541	落ちついて。	Tenanglah.
+12698657	私の爪は短すぎるわ。	Kukuku terlalu pendek.
+536790	彼らはまだ起きていない。	Mereka masih belum bangun.
+10007420	北京は中国の首都だ。	Beijing adalah ibu kota Tiongkok.
+774797	彼は若い時は音楽家だったという噂です。	Mereka mengatakan bahwa dia adalah musisi ketika masih muda.
+2666712	寝てるの？	Kamu sudah tidur?
+119585	彼が二階へあがっていくのが見えた。	Aku melihatnya naik ke lantai dua.
+594047	彼は悪童である。	Dia adalah anak nakal.
+3069749	メアリーに話し相手はいないが、彼女は寂しいと思っていない。	Mary tidak punya teman bicara, tapi dia tidak merasa kesepian.
+145180	新聞どこ？	Korannya mana?
+96000	彼らはまだ証拠を探している。	Mereka masih mencari bukti-buktinya.
+206725	その暴風雨は大損害をもたらした。	Hujan badai itu memberikan dampak kerusakan yang parah.
+201303	どうぞよろしく。	Senang bertemu denganmu.
+227679	おそらくインフルエンザですね。	Kemungkinan Anda terkena flu.
+2140083	その時計は動いてますか。	Apakah jam itu berfungsi?
+222305	この近くにはよいレストランがたくさんある。	Di dekat sini ada banyak restoran yang bagus.
+12132607	もう1つ提案があります。	Saya punya satu saran lagi.
+218827	これが郵便局で、あれが銀行です。	Ini kantor pos dan itu bank.
+221152	この小説は退屈だ。	Novel ini membosankan.
+2560309	死んじゃいたい。	Aku harap aku mati.
+87738	彼女は短気だ。	Dia adalah seorang yang pemarah.
+4710	知らない。	Tidak mengerti
+2530541	かくれんぼしよう。	Ayo main petak umpet!
+7241260	本当のことを言ってください。	Tolong katakan kebenarannya.
+152169	私をがっかりさせないでくれ。	Jangan buat aku kecewa.
+144419	人をからかってはいけない。	Jangan mempermainkan orang lain.
+9849407	あなたは兄弟で上から何番目ですか？	Anak keberapakah kamu?
+2774231	本当に泳げないの？	Beneran tidak bisa berenang?
+141032	選挙運動は成功し、彼女は当選した。	Kampanyenya sukses dan dia pun terpilih.
+197524	ひどい風邪を引きました。	Aku terkena flu berat.
+220311	この道はあまり車が通らないんだ。	Jalan ini jarang dilalui kendaraan.
+180199	教師はトムのたび重なる欠席を心配した。	Pak guru mengkhawatirkan Tom yang sering tidak hadir.
+2925502	いる？	Ada?
+225527	クリームチーズ取ってくれる？	Bisakah kau mengambilkanku krim keju?
+77469	列車は定刻に着いた。	Keretanya tiba sesuai jadwal.
+4975830	私たちは眠ります。	Kami tidur.
+86632	彼女は毎朝化粧をする。	Dia berdandan setiap pagi.
+2249871	やってみようよ。	Mari kita mencoba melakukannya.
+190695	一つは新しくて、もう一つは古いものです。	Yang satu baru, dan yang satunya lama.
+120716	彼がまだ来ていない。	Dia belum datang.
+10069369	って、知らないわけ？	Maksudnya, kamu ga tahu?
+5070	賛成です。	Aku setuju.
+12211401	トムはあと30分で着く。	Tom akan sampai 30 menit lagi.
+114406	彼はいやいやその仕事をした。	Dia melakukan pekerjaan itu dengan setengah hati.
+1503521	飛び跳ねて！	Lompat!
+11906499	この車は、高すぎるよ。	Mobil ini terlalu mahal.
+184119	額は２万円以上に達した。	Jumlahnya mencapai lebih dari 20.000 yen.
+789592	津波が来ますので注意してください。	Tsunami sedang menerjang, jadi mohon berhati-hati.
+2147113	手は清潔にしておきなさい。	Jagalah kebersihan tanganmu.
+2242013	これ見たことある？	Apa kamu sudah lihat ini?
+3014649	トムとメアリーが外で待ってるよ。	Tom dan Mary sedang menunggu di luar.
+177732	君はその事実を重視すべきだ。	Kau harus memperhitungkan fakta itu.
+3423911	田舎は何かと不便ですが、田舎ならではの良さもたくさんあります。	Hidup di kampung memang agak merepotkan, tetapi banyak pula hal positif yang hanya ada di kampung.
+4561568	来る？	Datang?
+2124147	お前が犯人だ。	Kamu adalah pelakunya.
+146660	少々お待ちいただけますか。	Bisa tolong tunggu sebentar?
+124891	田舎を歩いたあと疲れを感じたので、彼は昼寝をした。	Setelah lelah berjalan-jalan di desa, dia tidur siang.
+163803	私の兄は技師です。	Kakakku adalah insinyur.
+228315	ううん、もういいよ。お腹いっぱい。	Nggak, makasih. Aku sudah kenyang.
+2426389	彼女は猫が怖い。	Dia takut kucing.
+217766	これらの本を２冊とも読んだ。	Aku sudah membaca kedua buku ini.
+145016	申告する物はありますか。	Apakah ada yang ingin Anda beritahukan?
+1039376	トムは私をがっかりさせた。	Tom membuatku kecewa.
+77674	冷えたビールでも飲みながら話しましょう。	Mari kita mengobrol sambil minum bir dingin.
+1780301	どこへ行くの。	Kamu mau ke mana?
+192903	よい週末を！	Semoga akhir pekan Anda menyenangkan!
+167153	私たちには処理しなければならない問題がたくさんある。	Kami memiliki banyak masalah yang harus ditangani.
+1484719	花火が見える！	Kembang apinya terlihat!
+126358	注意して質問に答えなさい。	Jawab pertanyaanku dengan benar.
+12251433	リリーと申します。	Nama saya Lily.
+77739	涙が私の頬を流れ落ちた。	Air mataku mengalir di pipiku.
+161750	私はあなたに感謝する。	Aku berterima kasih padamu.
+79833	問題は教育の目的というよりも教育をどう行うかである。	Masalahnya bukan pada tujuan pendidikan tapi lebih kepada pelaksanaannya.
+188894	駅はどこですか。	Stasiunnya di mana?
+108094	彼は空想の世界に生きている。	Dia tinggal di dunia fantasi.
+3069894	あなたの考えが読めない。	Aku tidak bisa membaca pikiranmu.
+86294	彼女は旅行の準備に忙しい。	Dia sedang sibuk mempersiapkan diri untuk berlibur.
+121279	抜歯しないで済ます方法はありますか。	Apakah ada cara lain selain mencabut gigi?
+163983	私の家はここから遠い。	Rumahku jauh dari sini.
+171478	今日までいい天気でした。	Sampai hari ini cuacanya selalu cerah.
+178492	君のやっていることは間違っていないよ。	Apa yang kamu lakukan tidak salah.
+156040	私は秋より春のほうが好きです。	Aku lebih suka musim semi daripada musim gugur.
+77646	冷蔵庫にはほとんど食べ物がありません。	Di kulkas hampir tidak ada makanan.
+9735092	水泳は大好きです。	Aku sangat suka berenang.
+184879	外は、夏みたいだよ。	Di luar seperti musim panas.
+2568066	歌える。	Bisa menyanyi
+113762	彼はこの十年間平和のために力を尽くした。	Dia berjuang untuk mewujudkan perdamaian selama sepuluh tahun ini.
+89100	彼女は自分でそれをやってみた。	Dia mencoba melakukannya sendiri.
+190892	医者に見てもらったほうがいい。	Sebaiknya kamu mendapat pemeriksaan dokter.
+1894085	変だなあ。	Itu aneh.
+12251434	私はリリーです。	Saya Lily.
+8724072	他の出口はありますか？	Adakah pintu keluar lainnya?
+223198	このペンを使っていいですよ。	Kamu boleh menggunakan pulpen ini.
+163386	私の趣味はお話を書く事だ。	Hobiku menulis cerita.
+109682	彼は英語もフランス語も話せない。	Dia tidak bisa berbahasa Inggris maupun Prancis.
+158957	私はペンをなくしていた。	Aku kehilangan pulpenku.
+123019	二度と来るな。	Jangan pernah datang lagi.
+161112	私はクラスの中で最年長である。	Aku adalah yang paling tua di kelas.
+148894	借りた車の調子が悪いのですが。	Mobil yang saya pinjam kondisinya kurang baik.
+1035125	いつ仕事が終わりますか。	Kapan pekerjaanmu selesai?
+4760435	あなたのおかげです。	Itu berkat dirimu.
+8504258	いいね。	Bagus.
+349270	ロウソクの火が自然に消えた。	Api lilinnya mati sendiri.
+208042	その男は自分の脳を撃ち抜いた。	Pria itu menembak kepalanya sendiri.
+174534	戸を閉めてください。	Tolong tutup pintunya.
+3016254	眠いけど今寝たら明日のテストがやばい。	Bila saya mengantuk, saya akan kesulitan mengikuti tes besok.
+216095	しばらく雑誌を読んでいたら彼女がきた。	Dia datang setelah aku membaca majalah selama beberapa saat.
+148634	手をあげろ！	Angkat tangan!
+145937	食べすぎはいけない。	Jangan makan berlebihan!
+206173	その列車は予定どおりに到着した。	Kereta itu tiba sesuai jadwal.
+81561	本当なの？	Apa itu benar?
+1174232	お金ある？	Kamu punya uang?
+2733756	トムは目を閉じた。	Tom memejamkan mata.
+2494554	駅までは歩いて1時間です。	Sampai stasiun memakan waktu 1 jam dengan berjalan kaki.
+167523	私が日本に滞在したのはほんの数ヶ月だが、その間に次から次へと苦しい目にあった。	Aku baru tinggal di Jepang selama beberapa bulan, tapi selama itu aku terus menerus menghadapi kesulitan.
+2562842	雨降ってる？	Apa sedang hujan?
+95930	彼をよく見張れよ。	Tetap awasi dia.
+8248400	誰も彼を信じなかったけど。	Tapi tidak ada yang percaya padanya.
+112071	彼はたくさんお金を持っている。	Dia punya banyak uang.
+163960	私の家は公園のすぐ近くにある。	Rumahku dekat sekali dengan taman.
+686536	彼女は遠くから見れば美人だ。	Dia cantik kalau dilihat dari jauh.
+219306	この薬のおかげで私の風邪は治った。	Berkat obat ini pilek saya sembuh.
+230177	アメリカはとても大きい。	Amerika sangat besar.
+157473	私は君に3,000円借りがある。	Aku berutang 3.000 yen padamu.
+2622322	トムは好奇心旺盛だ。	Tom benar-benar penasaran.
+2241832	今から直します。	Saya akan memperbaikinya sekarang juga.
+82186	僕の探しているのはそんなんじゃない。	Bukan itu yang aku cari.
+193343	もっとクッキーはいかがですか。	Apa kamu mau kue lagi?
+121438	白いですか。	apakah putih?
+157889	私は覚悟ができている。	Saya siap.
+2422883	お名前をお伺いするのを忘れておりました。	Aku lupa menanyakan namamu.
+2135156	ジョンはジェーンの夫であった。	John dulunya adalah suami Jane.
+9838150	メアリーが何を考えているのかトムには分からなかった。	Tom tidak tahu apa yang Mary pikirkan tentang hal itu.
+175711	血は水より濃い。	Darah lebih kental dari air.
+82766	包みを開けて下さい。	Tolong buka paketnya.
+177635	君はどこにいたの？	Tadi kamu di mana?
+186354	我々が会議に参加する必要はない。	Kami tidak perlu menghadiri rapat itu.
+8999463	昨日の夜って私に電話した？	Kamu meneleponku kemarin malam?
+2733761	トムは一人旅が好きだ。	Tom suka melakukan perjalanan sendirian.
+1172799	誰がギターを弾いているの？	Siapa yang bermain gitar?
+4561958	お前ら狂ってる。	Kalian semua gila.
+111462	彼はどんなに一生懸命に挑戦しても成功しないだろう。	Seberapa pun kerasnya dia mencoba, dia tidak akan berhasil.
+199675	トレーシーはそのときまでお箸を使ったことが無かった。	Tracy belum pernah menggunakan sumpit sebelumnya.
+192333	レポートは今月の末日までに提出してください。	Tolong serahkan laporannya sebelum hari terakhir bulan ini.
+12595875	昨夜ここで何があったの？	Ada apa di sini semalam?
+92773	彼女はジョンが以前に愛してくれていたと思った。	Dia mengira bahwa dulu John mencintainya.
+1229075	ものすごくお腹がすいている。	Aku kelaparan.
+4235760	お飲み物はいかがなさいますか？	Minumnya bagaimana?
+95677	彼女がずうずうしく振舞っていることをみなが知っていた。	Semuanya tahu kalau dia itu berperilaku kurang ajar.
+1485558	これは本当ですか。	Apa ini benar?
+12462742	あの本は新しいです。	Buku itu baru.
+204582	それを私に見せてください。	Tolong perlihatkan itu padaku sebentar.
+5341	映画は2時に始まった。	Filmnya mulai jam dua.
+997266	あなたの話を信じるのはちょっと無理ですね。	Saya tidak dapat berpikir bahwa ceritamu benar.
+105271	彼は時折母親に手紙を書く。	Ia sesekali mengirim sepucuk surat kepada ibundanya.
+232279	あなたは英語の宿題をもう終えましたか。	Apakah anda sudah menyelesaikan pekerjaan rumah bahasa Inggris?
+12024147	レシートはいりません。	Tidak usah pakai struk.
+98208	彼らはいすを集めて整然と列に並べた。	Mereka mengumpulkan dan membariskan kursinya dengan rapi.
+672326	何が飲みたい？	Kamu mau minum apa?
+156378	私は時々図書館に出かける。	Kadang-kadang aku pergi ke perpustakaan.
+12319779	今夜は、勉強したくないな。	Malam ini aku tidak mau belajar.
+157478	君と一緒に行きたいんだ。	Aku ingin pergi bersamamu.
+2135157	ジョンとジェーンは夫婦だった。	John dan Jane dulunya adalah pasangan suami istri.
+144929	神の恵みがありますように。	Semoga Tuhan memberkatimu.
+2976561	ファイルが破損しています。	Berkasnya rusak.
+2974683	お金を見つけた。	Aku menemukan uangnya.
+2664712	UN は United Nations の略です。	UN adalah singkatan dari United Nations.
+1141342	私は非社交的かもしれないけれど人と話さないわけではない。	Aku mungkin antisosial tetapi bukan berarti aku tidak berbicara dengan orang lain.
+121524	配達は有料ですか。	Apa ada biaya pengiriman?
+235776	１時間以内に戻ってきます。	Aku akan kembali dalam waktu kurang dari satu jam.
+12462080	インターネット接続を確認してみてください。	Silakan cek koneksi internet Anda.
+430560	つづく。	Bersambung.
+2265680	いつごろ帰宅しますか。	Kapan Anda pulang ke rumah?
+2706876	トムは顔が広い。	Tom memiliki banyak kenalan.
+3055354	トムには言わないでね。心配かけたくないから。	Jangan beri tahu Tom, ya! Aku tidak ingin membuat dia cemas.
+193396	もちろん！	Tentu saja!
+12023873	あのお店、すごく雰囲気がいいの。	Toko itu suasananya sangat bagus.
+121612	馬をあの木につなぎなさい。	Tolong ikatkan kuda di pohon itu
+12698943	ボストンには一回しか行ったことがない。	Aku hanya pernah sekali ke Boston.
+95900	彼を見るといつでもつい同情してしまうんです。	Saya selalu ada simpati begitu melihat dirinya.
+151946	私達の先生はめったに笑わない。	Guru kami jarang tertawa.
+231211	あの映画、最低！	Film itu jelek sekali!
+227550	おぼれかけた人は息を吹き返した。	Pria yang hampir tenggelam itu kembali bernafas.
+3069873	ナオコは白い家に住んでいる。	Naoko tinggal di rumah putih.
+12388660	残念ながらちょっとした問題がある。	Sayangnya ada sedikit masalah.
+190492	一人で外出するのを許した。	Ia mengizinkannya pergi keluar sendirian.
+108870	彼は学校をよく休む。	Dia sering absen dari sekolah.
+81591	本気？	Beneran?
+144760	診察台に仰向けになってください。	Silahkan berbaring di atas meja pemeriksaan.
+5176	約束するよ。	Aku janji.
+77455	恋かな？	Apakah ini cinta?
+2125107	私の車はどこ？	Mobilku mana?
+12030387	お前にはできっこないって。	Kamu enggak akan bisa, sudah deh.
+101403	彼は入試に合格するために熱心に勉強しています。	Dia belajar keras agar dapat lulus di ujian masuk.
+196352	ぼくはこの本を古本屋で見つけた。	Aku menemukan buku ini di toko barang bekas.
+3126898	私たちはここに住んでいません。	Kami tidak tinggal di sini.
+152139	私を見なさい。	Lihat saya.
+10513260	フランスは好きですか？	Apa kau suka Prancis?
+6855705	あの人形怖い。	Boneka itu seram.
+174516	故障しているようです。	Sepertinya sedang rusak.
+5107	疲れているんだ。	Aku lelah.
+2060595	トムは歩けません。	Tom tidak bisa berjalan.
+2354096	冗談だよ。	Bercanda.
+138729	「兄弟はいますか？」「いいえ、一人っ子です」	"Apakah kamu punya saudara kandung?" "Tidak, saya anak satu-satunya."
+208306	その村はこの町の北２０マイルの所にある。	Desa itu berada 20 mil di sebelah utara kota ini.
+3069849	準備はできましたか？	Apakah Anda siap?
+4844473	座りなさい！	Duduklah!
+12726922	ミンスクは、ベラルーシの首都です。	Minsk adalah ibu kota Belarus.
+12317753	教えることが好きですか？	Apakah kamu suka mengajar?
+120380	彼が好きです。	Aku suka dia.
+12430781	出かけるより家にいる方が好きよ。	Aku lebih suka di rumah saja daripada keluar.
+121959	猫は暗がりでも目が見える。	Kucing bisa melihat meskipun gelap.
+1622575	彼女は元気？	Dia sehat?
+91917	彼女はとても頭が良い。	Dia sangat pintar.
+1001548	彼は私たちと一緒に行くことを望んでいる。	Dia berharap untuk bisa pergi bersama kami.
+10901905	この辞書はあまりよくないです。	Kamus ini tidak begitu bagus.
+12722148	傘は持っていかなくていいよ。	Tidak membawa payung tidak apa-apa, kok.
+5345	何が起きたのか話して下さい。	Ceritakan padaku apa yang telah terjadi?
+163926	私の家族は大家族である。	Keluargaku adalah keluarga yang besar.
+8532905	この花瓶は割れやすい。	Vas ini mudah pecah.
+5254853	反対です。	Berlawanan
+3488400	あー、眠い。	Ah, ngantuk.
+82554	忘れないうちに書き留めておいた方がいいですよ。	Sebaiknya kamu mencatatnya selagi masih ingat.
+3081413	私は猫を2匹飼っています。	Saya punya dua ekor kucing.
+8075139	ピザを食べたかった。	Aku ingin makan piza.
+3347244	トムにバカって言われた。	Aku dibilang bodoh sama Tom.
+191928	わたしたちはみな、人生において成功を収めようとするが、成功するのは、きわめて数少ない人たちである。	Di dalam hidup, kita semua berjuang untuk mencapai kesuksesan, namun sedikit sekali orang yang berhasil.
+551961	黙れ！	Diam!
+109359	彼は何才なんですか？	Berapa umurnya?
+108084	彼は偶然この古銭を骨董品店で見つけた。	Dia tidak sengaja menemukan koin tua ini di toko barang antik.
+158346	私は英語が読める。	Saya bisa membaca Bahasa Inggris.
+192599	ラジオをつけてくれ。	Nyalakan radionya.
+162932	私の髪はまだ洗ったばかりで濡れていた。	Rambutku masih basah karena aku baru saja keramas.
+1166421	パーティーでジャックとメアリーのそばにいたのは誰ですか。	Yang berada di pesta selain Jack dan Mary siapa?
+96487	彼らは田中氏をチームの主将に選んだ。	Mereka memilih pak Tanaka sebagai kapten tim.
+140886	全く同感です。	Saya sepenuhnya setuju.
+2639424	映画は好きじゃないんだ。	Aku tidak suka film.
+137966	体中がずきずき痛む。	Badan saya pada sakit semua.
+3456443	誰が日本語を話すことができますか。	Siapa yang bisa berbahasa Jepang?
+108155	彼は金持ちの家に生まれた。	Dia lahir di keluarga orang kaya.
+121901	熱があるんです。	Saya demam.
+207619	その店は信用がある。	Toko itu punya reputasi yang baik.
+213302	そのお金は彼ら二人で平等に分けられるでしょう。	Uang itu mungkin akan dibagi dua dengan rata.
+198428	パーティーを開いたらどうですか。	Bagaimana kalau mengadakan pesta?
+12093059	おじいちゃんは昔、板前さんでした。	Kakekku dulu seorang koki.
+218574	これはドイツから輸入した車です。	Ini adalah mobil yang diimpor dari Jerman.
+175405	嫌だ！	Tidak!
+223128	このミラノという料理はどういう料理方法ですか。	Makanan yang disebut Mirano ini bagaimana cara pembuatannya?
+232356	あなたはもっと一生懸命に英語を勉強すべきです。	Kau harus belajar bahasa Inggris dengan lebih keras.
+121666	波が高い。	Ombaknya tinggi.
+117248	彼の仕事には注意不足が表れていた。	Pekerjaannya terlihat kurang baik.
+98987	彼は両親から経済的に独立している。	Ia mandiri secara ekonomi dari orang tuanya.
+3014668	私、人に影響されやすいタイプなんです。	Aku adalah orang yang mudah terpengaruh.
+193786	もしも私が本当のことを話すようなことがあれば、彼は怒るだろう。	Kalau aku katakan padanya yang sebenarnya, dia akan marah.
+2734222	トムはいい医者になるでしょう。	Tom akan menjadi dokter yang baik.
+1036918	世界は危険な場所です。	Dunia ini adalah tempat berbahaya.
+2488879	トムは都市での生活に不慣れです。	Tom tidak terbiasa dengan kehidupan kota.
+152892	私は勉強する前にテレビを見ます。	Saya menonton televisi sebelum belajar.
+3957706	警察官は、彼を締め上げた。	Polisi itu membekuknya.
+1191296	私は中学二年生です。	Saya anak kelas delapan.
+12432468	トムのはどっち？	Punya Tom yang mana?
+201878	ドアに鍵をかけておかなかったなんて君は不注意だったよ。	Kamu ceroboh sekali tidak mengunci pintunya.
+164020	私の家に来てピアノを弾かないか。	Bisa datang ke rumah dan main piano?
+770333	あの人は誰ですか？	Siapa orang itu?
+1191427	お話し中、申し訳ありません。	Maaf telah mengganggu pembicaraan Anda.
+80075	木星の周辺を回っているもっと小さな惑星を見てケプラーは、外出中の王の回りを取り囲む護衛を思いだしたので、それを衛星と名付けたのだ。	Setelah melihat beberapa planet kecil yang mengorbit Jupiter, Kepler teringat pada para penjaga yang mengelilingi seorang raja ketika sedang bepergian, ia kemudian menamakannya satelit.
+1335486	彼女は年を取っている。	Dia sudah berumur.
+146658	少々お待ち下さい。	Mohon tunggu sebentar.
+85710	飛行機で行くのですか、それとも電車ですか。	Naik pesawat atau kereta?
+12779105	私はトムから目を離すことができなかった。	Aku tidak bisa mengalihkan pandanganku dari Tom.
+463492	手を上げなさい。	Angkat tanganmu.
+2499667	何でまだいるの？	Kenapa kamu masih di sini?
+186126	我々はエネルギー資源を浪費してはいけない。	Kita tidak boleh membuang-buang percuma sumber energi kita.
+11464974	今はここで働いてるんだ。	Sekarang aku bekerja di sini.
+79620	野球選手になりたいというあなたの夢は、一生懸命に努力すれば実現するでしょう。	Jika kamu bersungguh-sungguh, cita-citamu untuk menjadi pemain bisbol akan terwujud.
+235179	５０円です。	Harganya 50 yen.
+4975917	私は感謝しています。	Aku mengapresiasinya.
+203755	たくさんの本が出版されているが、そのうち読むに値するものは非常に少ない。	Banyak buku telah dipublikasikan, namun hanya sedikit diantara mereka yang menarik untuk dibaca.
+3169535	ごめん、起こしちゃった？	Maaf, aku bangunin kamu?
+123678	同時に少年たちはドアに殺到した。	Anak-anak laki-laki berdesak-desakan untuk masuk.
+210348	その仕事は明日までに仕上げなければならない。	Pekerjaan itu harus selesai sebelum besok.
+234783	ＵＳＳＲは何の略ですか。	Apa kepanjangan dari USSR?
+227963	えっと。	Coba saya lihat.
+3395376	トムから返事来た？	Ada balasan dari Tom?
+235245	四十歳になって初めて彼はドイツ語を学び始めた。	Dia baru mulai belajar bahasa Jerman setelah berusia empat puluh tahun.
+102585	彼は多くの障害にもかかわらずその仕事をした。	Dia melakukan pekerjaan itu meskipun ada banyak kendala.
+114005	彼はきっと成功するだろう。	Dia pasti berhasil.
+1780303	どこへ行きますか。	Kau mau pergi ke mana?
+11510349	どうしてオランダ語を学びたいのですか？	Mengapa kamu ingin belajar bahasa Belanda?
+12393572	なんでトムは怒っちゃったのかな。	Kira-kira Tom kenapa marah, ya?
+8702774	仰向けになって。	Angkat kepalamu.
+210947	その犬は病気らしい。	Anjing itu nampaknya sakit.
+195863	ほんの冗談だよ。	Cuma bercanda.
+83136	母には４人の兄弟がいます。	Ibuku memiliki 4 saudara laki-laki.
+2948328	一つ知りたいことがあります。	Ada satu hal yang ingin aku tahu.
+108070	彼は君が考えているようなばかではない。	Dia tidak sebodoh yang kamu kira.
+151903	私達は、時々店で会う。	Kami terkadang bertemu di toko.
+12662597	父と兄は、あの工場で働いてます。	Ayah dan kakak laki-lakiku bekerja di pabrik itu.
+140912	全くあなたのおっしゃる通りです。	Tepat seperti apa yang Anda katakan.
+200828	としお君は誰が好きですか。	Siapa yang Toshio sukai?
+1039551	助けてください。	Tolonglah aku.
+172518	今回だけは許してやろう。	Aku hanya memaafkanmu kali ini saja.
+10191531	この言語が大好きだ。	Aku sangat suka bahasa ini.
+1099055	君の専門は何？	Jurusanmu apa?
+4751842	ここにはよく来るの？	Apa kamu sering ke sini?
+9939458	俺、トムより上手さ。	Aku lebih hebat daripada Tom.
+176034	芸術はみんなに愛されている。	Seni itu disukai oleh semua orang.
+91943	彼女はとても賢い人だ。	Ia memang bijaksana.
+3069755	メアリーはまた失敗してしまった。しかしながら、彼女はまだ若い。	Mary gagal lagi. Meski begitu, dia masih muda.
+3169405	なんか今日はついてないみたい。	Rasa-rasanya hari ini aku kurang beruntung.
+118371	彼のお父さんは今入院中だそうです。	Sepertinya ayahnya sedang masuk rumah sakit.
+2223768	彼女に妬いてるの？	Apa kau cemburu padanya?
+231175	あの家はレンガ造りだ。	Rumah itu dibangun dari batu bata.
+81506	本当のことを教えてよ。	Katakan padaku yang sebenarnya.
+348098	ようこそ！	Selamat datang!
+1518076	「年はいくつ？」「16歳です」	"Umurmu berapa?" "16 tahun."
+4965	君は天使のような人だ！	Kamu seperti malaikat!
+12716898	雪がとけた。	Saljunya meleleh.
+2946836	異議あり！	Keberatan!
+12819680	夜は寒かった。	Malam itu dingin.
+144382	人を馬鹿にするな。	Jangan mempermainkan orang lain.
+123886	逃げるな。	Jangan melarikan diri.
+3488188	よくやった！	Kerja yang bagus!
+4734	心配しないで。	Tolong jangan cemas
+9496139	二度とそれを買うんじゃないぞ。	Jangan beli lagi barang itu.
+147857	宿題を済ませてから、彼はテレビを見た。	Setelah menyelesaikan pekerjaan rumahnya, ia menonton TV.
+163977	私の家はにぎやかな通りに面しています。	Rumahku menghadap jalan ramai.
+2420276	彼は古びた靴をはいていた。	Dia mengenakan sepatu tua.
+124709	電話に出てちょうだい。	Tolong angkat teleponnya.
+1180093	Aは十分だが、Bはそうではない。	Untuk A cukup, tetapi tidak demikian untuk B.
+194179	もう時間はない。	Tidak ada waktu lagi.
+774807	彼女は友達に好意を持ってもらいます。	Dia disukai teman-temannya.
+3597483	トムってめっちゃ早口だね。	Tom ngomongnya cepat yah.
+196077	ボブが来るまで私たちは始めません。	Kami tidak akan memulainya hingga Bob datang.
+201657	どうかドアを閉めてくれませんか。	Bisa tolong Anda tutup pintunya?
+2686640	準備完了！	Persiapannya sudah selesai!
+118368	彼のお母さんは以前歌手だった。	Ibunya dulu seorang penyanyi.
+170149	昨日、私はエレンに手紙を出した。	Kemarin, aku mengirim surat ke Elen.
+5675031	食べ物！	Makanan!
+220012	この部屋はそう大きくはない。	Kamar ini tidak terlalu besar.
+77211	和食を食べたことはありますか。	Kamu pernah makan masakan Jepang?
+9594110	トムは翻訳者です。	Tom seorang penerjemah.
+233846	あなたと健とどちらが背が高いですか。	Antara kau dan Ken, siapa yang badannya lebih tinggi?
+10068694	人々は城の外へと走り出た。	Orang-orang berlarian keluar istana.
+224940	コーヒーが飲みたくて仕方がない。	Aku ingin sekali minum kopi.
+4740	私は彼らにチケットをもう一枚送ってくれるように頼んだ。	Aku memberi tahu mereka untuk mengirimkanku satu tiket lagi.
+92229	彼女はそれを脱いだ。	Dia menanggalkannya.
+369372	彼があっと言う間に飛び出しました。	Dia keluar dalam sekejap mata.
+3029988	外は雪が降ってるよ。	Di luar turun salju lo.
+198599	ネズミは臆病な生き物だ。	Tikus itu hewan yang penakut.
+2985765	世界を救えるのはお前だけだ！	Kamu satu-satunya orang yang bisa menyelamatkan dunia!
+4655026	これは君の本ですか？	Apa ini bukumu?
+155525	私は石油会社に勤めている。	Saya bekerja di sebuah perusahaan minyak.
+2941380	トムんち行ったことある？	Kamu pernah ke rumah Tom?
+1194283	いつからラテン語を勉強してるの？	Sejak kapan kamu belajar bahasa Latin?
+139062	彼はよくテレビに出ます。	Dia sering muncul di televisi.
+140070	息子の失敗は私が責任を負います。	Saya bertanggung jawab atas kegagalan anak saya.
+1680686	こんにちは、如何ですか？	Halo, bagaimana kabarmu?
+163707	本気で言ってるんです。	Aku serius mengatakannya.
+12398631	前はそこにあった。	Sebelumnya itu ada di situ.
+1112854	私は外国にたくさんの友達がいます。	Aku punya banyak teman di luar negeri.
+233807	あなたにお会いしたい女の人が来ています。	Wanita yang ingin bertemu denganmu sudah datang.
+1452432	彼女は彼より若い。	Dia lebih muda darinya.
+85691	飛行機の速度はヘリコプターのそれよりはるかに速い。	Kecepatan pesawat jauh lebih tinggi daripada helikopter.
+94277	彼女の職業は何ですか。	Apa pekerjaannya?
+4702	何かしてみましょう。	Mari kita mencoba melakukan sesuatu.
+2733764	トムは親しみやすい人だ。	Tom adalah orang yang ramah.
+404097	お腹がすいた。	Saya lapar.
+467658	私は医師です。	Saya dokter.
+152558	私は夜更かしをしないことにしている。	Aku membiasakan diri untuk tidak begadang.
+3363186	私はインドネシアに住んでいます。	Saya tinggal di Indonesia.
+152947	私は復活祭のパレードを見て楽しんだ。	Saya menikmati Parade Easternya.
+778262	ついに！	Akhirnya!
+4443360	止まれ！	Berhenti!
+8722317	まだお腹すいてる？	Apakah kamu masih lapar?
+159493	私はちょうど朝食を済ませたところです。	Saya baru saja selesai makan pagi.
+5253033	忘れた。	Sudah lupa.
+91466	彼女はまだ未成年だ。	Dia masih di bawah umur.
+85692	飛行機の席は予約しましたか。	Sudah pesan tempat di pesawat?
+8688914	寂しいの？	Kesepian?
+473068	疲れた！	Aku capek!
+224951	コートを着るのを手伝ってあげよう。	Biar kubantu memakai jas.
+2838403	何かアレルギーはありますか？	Apa Anda punya alergi?
+151969	私達の言うことを聞きなさい。	Tolong dengar apa yang kami katakan.
+208399	その選挙運動が成功して、彼は選挙に勝った。	Kampanyenya sukses dan dia pun terpiliih dalam pemilu.
+1436042	トムは幸せだった。	Tom merasa bahagia.
+594334	彼はわんぱくな少年です。	Dia anak nakal.
+8389355	品質がいい。	Kualitasnya bagus.
+199577	どんなことをしても彼は決して怒らない。	Apapun yang kau lakukan, dia tidak akan marah.
+236991	どうぞおかけ下さい。	Silakan duduk.
+142526	静かにしていましょう。	Ayo jangan berisik.
+217296	こんにちは、トム。	Halo, Tom!
+1335472	彼女はスイス生まれだ。	Dia lahir di Swiss.
+2484360	トムは紙飛行機を作るのが好きだ。	Tom suka membuat pesawat kertas.
+112067	彼はたくさんの金を持っている。	Dia punya banyak uang.
+103413	彼は世界中に友達がいる。	Dia memiliki teman di seluruh dunia.
+4222702	野球は好きじゃないの？	Apakah kamu tidak menyukai softball?
+4898213	そういうわけで僕は嘘をついたんだ。	Maka dari itulah aku berbohong.
+200018	トムはビルほど速く走らない。	Tom tidak berlari secepat Bill.
+217776	これらの本は健二のものですか。	Apakah buku ini karangan Kenji?
+207741	その通り！	Tepat sekali!
+88677	彼女は少し皮肉っぽく話した。	Dia berbicara dengan sedikit menyindir.
+147381	助けてくれ。	Tolong aku.
+7189810	みなさん、お腹すいてますか？	Apa kalian lapar?
+114113	彼はかなりのお金を持っている。	Dia punya uang dalam jumlah yang besar.
+3069882	私の見立てでは、それは極めて高価である。	Kelihatannya menurutku itu terlalu mahal.
+774809	一緒に来るの？	Apa kamu mau ikut?
+400865	こんにちは、お元気ですか。	Hai, bagaimana kabarmu?
+2562503	混ぜて。	Campurkan!
+3069964	あなたはどんなジャンルの本が好きですか？	Jenis musik apa yang kamu suka?
+1532832	ありがとう。	Terima kasih.
+5320	どこに行きますか？	Kau mau pergi ke mana?
+12170450	一人で運ぶには大きすぎる。	Ini terlalu besar untuk dibawa satu orang.
+201084	トーマス・エジソンは電球を発明した。	Thomas Edison menciptakan bola lampu.
+188019	何が起こっているのかぜひ知りたい。	Aku ingin tahu apa yang terjadi di sini?
+146270	上映はいつから始まりますか。	Kapan pemutaran filmnya dimulai?
+1035916	この人たちは誰ですか。	Mereka ini siapa?
+163388	私の趣味のひとつは造花をつくることです。	Salah satu hobiku membuat bunga palsu.
+184084	株価はこれまでの最低に下がった。	Harga saham anjlok ke titik terendah.
+140369	窓を壊したのはジャックでしたか。	Apakah Jack yang memecahkan jendelanya?
+179756	金には困っていないよ。	Aku tidak bermasalah dengan keuanganku.
+232394	あなたはほんとうに彼があなたに真実を告げると思っていたのですか。	Apa kau benar-benar berpikir bahwa ia mengatakan yang sejujurnya kepadamu?
+232712	あなたはこの質問に答える必要はない。	Anda tidak perlu menjawab pertanyaan ini.
+82199	僕の上着は君のと仕立て方が違う。	Jaketku berbeda modelnya dengan milikmu.
+81932	僕は君の名を呼ぶ。	Aku memanggil namamu.
+155091	昼はホットドッグを食べたんだ。	Saya makan Hotdog siang ini.
+4836754	どこが痛むの？	Sakitnya di mana?
+5675039	どう？	Gimana?
+192735	よし始め。	Bersiap.
+348822	愛してるよ。	aku mencintaimu
+11240580	本当かどうかは分かんないけど、そう言ってる人も多いよ。	Aku tidak tahu itu benar atau tidak, tapi banyak orang yang bilang begitu.
+231471	あなたも悪くありません。	Kamu juga tidak buruk.
+6850173	私はそこでどんな問題も起こしたくない。	Aku tidak mau ada masalah di sana.
+188129	何かお探しですか。	Anda mencari sesuatu?
+163381	私の趣味はピアノを弾くことです。	Hobiku bermain piano.
+2120189	悲しいの？	Kamu sedih?
+106912	彼は妻が病気の時一人で食事を作った。	Dia makan seorang diri ketika istrinya sakit.
+226572	お名前は？	Siapa nama Anda?
+203675	たこは上へ上っていった。	Layang-layangnya naik ke atas.
+221009	この身振りは若い人たちにはよく知られている。	Isyarat ini sangat dikenal di kalangan muda.
+1200152	ずっと会いたいと思っていたんだよ。	Sudah lama aku ingin bertemu denganmu.
+108977	彼は階下におりてきた。	Dia turun ke lantai bawah.
+2063343	ちょっと見せて。	Coba liat bentar.
+126928	地球的規模の気候の変化が原因で恐竜が絶滅したのかもしれない。	Perubahan iklim global mungkin jadi penyebab punahnya dinosaurus.
+1134421	まだ昼ご飯を食べてないんだ。	Aku belum makan siang.
+175045	元気？	Apa kabar?
+1699600	誰と一緒に住んでるの？	Kamu tinggal bersama siapa?
+770283	ご家族について何か知っていますか。	Apakah kamu tahu tentang keluargamu sendiri?
+1782455	アルメニアについての本がありますか。	Apa kau punya buku tentang Armenia?
+2265633	お飲み物は何にしますか。	Minumnya mau yang mana?
+174250	お茶をもらえますか。	Boleh saya minta teh?
+2465477	もう少し、先生が言っていることに集中して聞いていれば、理解できると思うよ。	Menurutku jika kamu mendengarkan apa yang dikatakan gurumu dengan seksama, kamu akan bisa memahaminya.
+81560	本当に？	Beneran?
+144945	神があなたを祝福してくれますように。	Semoga Tuhan memberkatimu.
+12319831	ねぇ、見て！見て！大きな虹が出てるよ！	Hei, lihat! Lihat! Ada pelangi besar!
+202332	できるだけ高く跳びなさい。	Lompatlah setinggi mungkin.
+86699	彼女は僕の右足を思い切り蹴りつけた。	Dia menendang kaki kananku sekuat tenaga.
+1171907	ちょっと静かにしてください。	Tolong diam sebentar.
+2786667	まだ眠いよ。	Aku masih ngantuk.
+222362	この魚は大きいな。	Ikan ini besar.
+163957	私の家は市の北部にある。	Rumahku di sebelah utara kota.
+120471	彼が急速に日本語を習得するので私は嬉しかった。	Saya senang dia bisa belajar bahasa Jepang dengan cepat.
+93833	彼女の話では彼は来ないそうだ。	Dia tidak datang, katanya.
+198141	バスは１０分ごとに通っている。	Busnya datang dan pergi setiap 10 menit.
+3629986	ああ！	Ah!
+2656832	私は食べなければいけない。	Aku harus makan.
+3548591	トムはどれくらいお腹すいてる？	Seberapa lapar kamu, Tom?
+188894	駅はどこですか。	Stasiun kereta apinya di mana?
+173631	広いな！	Luas ya!
+1866529	彼はどこに行った？	Dia pergi ke mana?
+8903744	普段は家で食事するよ。	Aku biasanya makan di rumah.
+1293330	分かった！	Aku mengerti!
+151216	紙がほしい。	Aku ingin kertas.
+118219	彼のやったことには何か理由があるに違いない。	Pasti ada alasan atas apa yang telah ia perbuat.
+111488	彼はトムよりずっと若い。	Dia jauh lebih muda ketimbang Tom.
+178222	君の手紙で私はうれしくなった。	Aku bahagia karena suratmu.
+5254848	食べた。	Aku sudah makan.
+2413217	見ているだけです。	Saya cuma melihat-lihat.
+1751777	近いうちに顔出すよ。	Dia akan perlihatkan batang hidungnya tak lama lagi.
+11543197	これはおもちゃじゃない！	Ini bukan mainan!
+1422569	これは興味深い。	Ini membuatku penasaran.
+10049561	君、学生だよね？	Kamu pelajar, kan?
+3418236	この食べ物は生だ。	Makanan ini mentah.
+161975	私は２年前に禁煙した。	Saya berhenti merokok 2 tahun yang lalu.
+212999	そのソファーに座るな。	Jangan duduk di sofa itu.
+9176821	これは本物のダイヤモンドではありません。	Ini bukan berlian sungguhan.
+1296635	こっちに来て。	Kemari.
+79228	由美はテニスをするのが上手です。	Yumi pandai bermain tenis.
+762125	了解。	Dimengerti.
+215625	ジョーダンさんは少し驚いた。	Pak Jordan agak terkejut.
+3050886	母は弁護士です。	Ibuku adalah seorang pengacara.
+2570445	私は弱かった。	Aku ini lemah.
+102594	彼は多くの困難にもかかわらず、成功した。	Dia berhasil meskipun terdapat banyak kesulitan.
+2718488	12月24日はクリスマスイブです。	24 Desember adalah perayaan Hari Natal.
+233794	あなたにお目にかかると彼は喜ぶだろうと思います。	Saya pikir, dia akan senang jika bertemu denganmu.
+161581	私はあの歌のメロディーが思い出せない。	Saya tidak bisa mengingat melodi lagu itu.
+1859981	起きなさい。	Bangunlah.
+3115532	ちょっと手伝ってもらえませんか。	Bisa tolong bantu saya sebentar?
+4562405	この工場は夜でも営業してる。	Pabrik ini beroperasi meskipun di malam hari.
+10906783	トーマスはフランスに住んでいるが、仕事はベルギーで行っている。	Thomas tinggal di Prancis, tapi kerja di Belgia.
+12412349	魚は食べれません。	Saya tidak bisa makan ikan.
+344899	やってみましょう。	Mari kita mencoba melakukannya.
+1643773	あのマヨネーズの中、添加物ばっかり！	Mayones itu dipenuhi oleh bahan kimia!
+3400900	趣味はドライブとギターです。	Hobi saya adalah mengemudi dan bermain gitar.
+78157	旅行は楽しかったですか。	Apa perjalanannya menyenangkan?
+8864769	このコーヒーは甘い。	Kopi ini manis.
+232414	あなたはピアノをやるそうですね。	Aku dengar kau bermain piano.
+2764100	ママ、おなかすいた。	Mama, perutku lapar.
+2526764	トムは背中を撃たれた。	Tom punggungnya tertembak.
+2335272	僕は一度テレビに出た。	saya muncul sekali di telivisi
+774810	一緒に来ますか？	Apa kamu mau ikut?
+90398	彼女は金持ちです。	Dia kaya.
+195457	まだ学校へ行けるほど元気にはなっていません。	Aku masih belum cukup sehat untuk bisa pergi ke sekolah.
+198997	ナンシーはテニスをしません。	Nancy tidak bermain tenis.
+232397	あなたはボタンを押しさえすればいい。	Yang harus kau lakukan adalah menekan tombolnya.
+12729715	ここで君に会えるとトムが言った。	Tom berkata bahwa kami akan menemukanmu di sini.
+4898213	そういうわけで僕は嘘をついたんだ。	Oleh sebab itulah aku berbohong.
+180371	教えていただいてありがとう。	Terima kasih atas informasinya
+224946	コーヒーが１杯飲みたいのですが。	Saya ingin meminum secangkir kopi.
+85713	飛行機で行くと高くつくわよ。	Kalau naik pesawat bakalan mahal tau.
+2177211	どれくらいの頻度で泳ぎに行くのですか。	Seberapa sering kamu pergi berenang?
+146299	賞は彼の手に。	Hadiahnya jatuh ke tangannya.
+108479	彼は急いで英国から帰国した。	Dia buru-buru pulang dari Inggris.
+9028616	牛の尻尾は長い。	Ekor sapi panjang.
+163956	私の家は大きいです。	Rumahku besar.
+120568	彼が何時着くのかはっきりとは知らない。	Saya tidak tahu pasti kapan dia tiba.
+3621789	私が謝っていたと、トムに伝えて。	Sampaikan maaf saya kepada Tom.
+3752187	何やってるの？	Apa yang sedang kamu lakukan?
+94564	彼女の顔はすすだらけ。	Mukanya tertutup oleh jelaga.
+112483	彼はその動物についてほとんど知らない。	Dia sama sekali tidak tahu tentang hewan itu.
+4845	違うよ、新しい彼じゃない。	berbeda loh, bukan pacar baru
+232131	あなたは休みの日にどこへ行きますか。	Anda akan pergi ke mana di hari libur?
+107072	彼は今日も帰りが遅い。	Hari ini pun ia pulang terlambat.
+2720737	トムは少し酔っていた。	Tom sedikit mabuk.
+2252496	私には双子の妹がいる。	Aku punya saudara kembar adik perempuan.
+1484869	美しい！	Cantik sekali!
+95051	彼女にお目にかかりたい。	Saya ingin bertemu dengan beliau.
+2135917	あなたは本当にもう一度ボストンに引っ越したいのですか。	Apa kau benar-benar ingin pindah ke Boston lagi?
+3983743	明日何時に会おうか？	Besok kita bertemu jam berapa?
+90882	彼女は何百冊という本を持っている。	Dia memiliki beratus-ratus buku.
+12593033	土曜日はお仕事ですか？	Apakah Anda bekerja pada hari Sabtu?
+5748465	あなたに影響力はない。	Kamu tidak punya pengaruh.
+9738199	葉が散ってゆく。	Daun-daun berguguran.
+236708	英語には５０万語以上の単語があると見積もられた。	Diperkirakan ada lebih dari 500 ribu kata dalam bahasa Inggris.
+192664	ライター持ってる？	Punya korek?
+166828	私たちの飛行機は午後６時ちょうどに離陸した。	Pesawat kami lepas landas tepat jam 6 malam.
+4826	何が言いたいのか分からないなあ。	saya tidak tau apa yang ingin dibicarakan
+1576172	おはようございます！	Selamat pagi!
+1170393	ピンクを注文したのに、青いのが届いたんです。	Padahal saya pesan yang merah muda, tapi malah biru yang sampai.
+201105	どう思う？	Bagaimana menurutmu?
+980707	どうして花を買ったの？	Kenapa kamu beli bunga?
+97349	彼らは泣きそうな顔をしていた。	Mereka tampak seperti akan menangis.
+12047480	これはカナダのお金だよ。	Ini uang Kanada, lo.
+166860	私たちの仲間に入るのが有利だ。	Kau akan mendapatkan keuntungan jika bergabung dengan kami.
